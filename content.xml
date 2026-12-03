@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260510014031X84XZ2</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260510014031QJDJF9</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>0.0.0-nightly-202605080708</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Madrid: datos y planes para visitarla</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v0.0.0-nightly-202605080708</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778373624684</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>b0ee1597-1e0b-4c11-99c0-77679da8c931</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Datos importantes</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Datos importantes</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>b0ee1597-1e0b-4c11-99c0-77679da8c931</odePageId>
+      <odeBlockId>1b6035c04c0440f7a5cd</odeBlockId>
+      <blockName>Madrid de un vistazo</blockName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>b0ee1597-1e0b-4c11-99c0-77679da8c931</odePageId>
+          <odeBlockId>1b6035c04c0440f7a5cd</odeBlockId>
+          <odeIdeviceId>13a4ab918a584e2a8c0b</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView>&lt;p&gt;La capital de España está a unos 650 metros de altitud, con museos de primer nivel, parques enormes y una intensa vida de calle.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Capital desde 1561:&lt;/strong&gt; Felipe II instaló aquí la corte.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Población:&lt;/strong&gt; unos 3,4 millones en la ciudad y cerca de 7 millones en el área metropolitana.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Altitud:&lt;/strong&gt; aproximadamente 650 m, una de las capitales más altas de Europa.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Km 0:&lt;/strong&gt; en la Puerta del Sol parten las carreteras radiales de España.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Símbolo:&lt;/strong&gt; el oso y el madroño; su estatua está en la Puerta del Sol.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fiesta mayor:&lt;/strong&gt; San Isidro, patrón de Madrid, el 15 de mayo.&lt;/li&gt;&lt;/ul&gt;</htmlView>
+          <jsonProperties>{"textTextarea": "&lt;p&gt;La capital de España está a unos 650 metros de altitud, con museos de primer nivel, parques enormes y una intensa vida de calle.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Capital desde 1561:&lt;/strong&gt; Felipe II instaló aquí la corte.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Población:&lt;/strong&gt; unos 3,4 millones en la ciudad y cerca de 7 millones en el área metropolitana.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Altitud:&lt;/strong&gt; aproximadamente 650 m, una de las capitales más altas de Europa.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Km 0:&lt;/strong&gt; en la Puerta del Sol parten las carreteras radiales de España.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Símbolo:&lt;/strong&gt; el oso y el madroño; su estatua está en la Puerta del Sol.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fiesta mayor:&lt;/strong&gt; San Isidro, patrón de Madrid, el 15 de mayo.&lt;/li&gt;&lt;/ul&gt;"}</jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>bb4035d6-cc07-4214-9e0d-e57dc70af689</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Qué hacer</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Qué hacer</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>bb4035d6-cc07-4214-9e0d-e57dc70af689</odePageId>
+      <odeBlockId>bf17ebf99c8840f281a1</odeBlockId>
+      <blockName>Arte e historia</blockName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>bb4035d6-cc07-4214-9e0d-e57dc70af689</odePageId>
+          <odeBlockId>bf17ebf99c8840f281a1</odeBlockId>
+          <odeIdeviceId>fad34ab12b704250a189</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView>&lt;h3&gt;Museo del Prado&lt;/h3&gt;&lt;p&gt;Velázquez, Goya, El Greco y Rubens en una de las mejores pinacotecas del mundo. Reserva entrada y dedica al menos tres horas.&lt;/p&gt;&lt;h3&gt;Museo Reina Sofía&lt;/h3&gt;&lt;p&gt;Arte moderno y contemporáneo, con el &lt;em&gt;Guernica&lt;/em&gt; de Picasso. Forma el Paseo del Arte con el Prado y el Thyssen.&lt;/p&gt;&lt;h3&gt;Palacio Real&lt;/h3&gt;&lt;p&gt;Residencia oficial de la Corona, con salones, armería y farmacia real. Al lado está la catedral de la Almudena.&lt;/p&gt;&lt;h3&gt;Plaza Mayor y Madrid de los Austrias&lt;/h3&gt;&lt;p&gt;Plaza del siglo XVII, Mercado de San Miguel y calles de La Latina hasta la Puerta del Sol.&lt;/p&gt;</htmlView>
+          <jsonProperties>{"textTextarea": "&lt;h3&gt;Museo del Prado&lt;/h3&gt;&lt;p&gt;Velázquez, Goya, El Greco y Rubens en una de las mejores pinacotecas del mundo. Reserva entrada y dedica al menos tres horas.&lt;/p&gt;&lt;h3&gt;Museo Reina Sofía&lt;/h3&gt;&lt;p&gt;Arte moderno y contemporáneo, con el &lt;em&gt;Guernica&lt;/em&gt; de Picasso. Forma el Paseo del Arte con el Prado y el Thyssen.&lt;/p&gt;&lt;h3&gt;Palacio Real&lt;/h3&gt;&lt;p&gt;Residencia oficial de la Corona, con salones, armería y farmacia real. Al lado está la catedral de la Almudena.&lt;/p&gt;&lt;h3&gt;Plaza Mayor y Madrid de los Austrias&lt;/h3&gt;&lt;p&gt;Plaza del siglo XVII, Mercado de San Miguel y calles de La Latina hasta la Puerta del Sol.&lt;/p&gt;"}</jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>bb4035d6-cc07-4214-9e0d-e57dc70af689</odePageId>
+      <odeBlockId>24e62043cc244dca8d7c</odeBlockId>
+      <blockName>Aire libre</blockName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>bb4035d6-cc07-4214-9e0d-e57dc70af689</odePageId>
+          <odeBlockId>24e62043cc244dca8d7c</odeBlockId>
+          <odeIdeviceId>078b01f47cf64b3eab35</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView>&lt;h3&gt;Parque del Retiro&lt;/h3&gt;&lt;p&gt;Patrimonio Mundial de la UNESCO. Alquila una barca, visita el Palacio de Cristal y descansa a la sombra.&lt;/p&gt;&lt;h3&gt;Templo de Debod&lt;/h3&gt;&lt;p&gt;Un templo egipcio auténtico, regalo de Egipto a España. Ve al atardecer: es un gran mirador.&lt;/p&gt;&lt;h3&gt;Casa de Campo y Madrid Río&lt;/h3&gt;&lt;p&gt;Rutas en bici o a pie junto al Manzanares y el mayor parque urbano de la ciudad.&lt;/p&gt;</htmlView>
+          <jsonProperties>{"textTextarea": "&lt;h3&gt;Parque del Retiro&lt;/h3&gt;&lt;p&gt;Patrimonio Mundial de la UNESCO. Alquila una barca, visita el Palacio de Cristal y descansa a la sombra.&lt;/p&gt;&lt;h3&gt;Templo de Debod&lt;/h3&gt;&lt;p&gt;Un templo egipcio auténtico, regalo de Egipto a España. Ve al atardecer: es un gran mirador.&lt;/p&gt;&lt;h3&gt;Casa de Campo y Madrid Río&lt;/h3&gt;&lt;p&gt;Rutas en bici o a pie junto al Manzanares y el mayor parque urbano de la ciudad.&lt;/p&gt;"}</jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>bb4035d6-cc07-4214-9e0d-e57dc70af689</odePageId>
+      <odeBlockId>44399369acb74395b538</odeBlockId>
+      <blockName>Ocio y compras</blockName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>bb4035d6-cc07-4214-9e0d-e57dc70af689</odePageId>
+          <odeBlockId>44399369acb74395b538</odeBlockId>
+          <odeIdeviceId>b5e9bcd537534cc79b5f</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView>&lt;h3&gt;Gran Vía&lt;/h3&gt;&lt;p&gt;La avenida de los teatros, musicales y cines, con fachadas históricas.&lt;/p&gt;&lt;h3&gt;El Rastro&lt;/h3&gt;&lt;p&gt;Mercadillo de domingos y festivos en La Latina. Ve temprano y termina con un vermut.&lt;/p&gt;&lt;h3&gt;Fútbol&lt;/h3&gt;&lt;p&gt;Un partido del Real Madrid en el Bernabéu o del Atlético en el Metropolitano es una experiencia en sí misma.&lt;/p&gt;</htmlView>
+          <jsonProperties>{"textTextarea": "&lt;h3&gt;Gran Vía&lt;/h3&gt;&lt;p&gt;La avenida de los teatros, musicales y cines, con fachadas históricas.&lt;/p&gt;&lt;h3&gt;El Rastro&lt;/h3&gt;&lt;p&gt;Mercadillo de domingos y festivos en La Latina. Ve temprano y termina con un vermut.&lt;/p&gt;&lt;h3&gt;Fútbol&lt;/h3&gt;&lt;p&gt;Un partido del Real Madrid en el Bernabéu o del Atlético en el Metropolitano es una experiencia en sí misma.&lt;/p&gt;"}</jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>bb4035d6-cc07-4214-9e0d-e57dc70af689</odePageId>
+      <odeBlockId>4d9b7875e32f4f579faf</odeBlockId>
+      <blockName>Excursiones</blockName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>bb4035d6-cc07-4214-9e0d-e57dc70af689</odePageId>
+          <odeBlockId>4d9b7875e32f4f579faf</odeBlockId>
+          <odeIdeviceId>9421e23c9573424db0b3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView>&lt;h3&gt;Toledo y Segovia&lt;/h3&gt;&lt;p&gt;Dos ciudades Patrimonio de la Humanidad a unos 30 minutos en tren de alta velocidad.&lt;/p&gt;&lt;h3&gt;El Escorial y Alcalá de Henares&lt;/h3&gt;&lt;p&gt;El monasterio de Felipe II en la sierra y la ciudad natal de Cervantes, con su universidad histórica.&lt;/p&gt;</htmlView>
+          <jsonProperties>{"textTextarea": "&lt;h3&gt;Toledo y Segovia&lt;/h3&gt;&lt;p&gt;Dos ciudades Patrimonio de la Humanidad a unos 30 minutos en tren de alta velocidad.&lt;/p&gt;&lt;h3&gt;El Escorial y Alcalá de Henares&lt;/h3&gt;&lt;p&gt;El monasterio de Felipe II en la sierra y la ciudad natal de Cervantes, con su universidad histórica.&lt;/p&gt;"}</jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>d529da3c-4db7-4155-9a90-2e187905c5d8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Comer y cuándo ir</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Comer y cuándo ir</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>d529da3c-4db7-4155-9a90-2e187905c5d8</odePageId>
+      <odeBlockId>d61c8ac413aa4ccfae19</odeBlockId>
+      <blockName>Qué comer</blockName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>d529da3c-4db7-4155-9a90-2e187905c5d8</odePageId>
+          <odeBlockId>d61c8ac413aa4ccfae19</odeBlockId>
+          <odeIdeviceId>c92f84dc711d4bb8b37c</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView>&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Bocadillo de calamares:&lt;/strong&gt; el clásico de la zona de la Plaza Mayor.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Cocido madrileño:&lt;/strong&gt; plato de cuchara en tres vuelcos: sopa, garbanzos y carnes.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tortilla de patatas y croquetas:&lt;/strong&gt; en cualquier bar de barrio.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Churros con chocolate:&lt;/strong&gt; para desayunar o tras una noche larga.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vermut:&lt;/strong&gt; el aperitivo de los domingos.&lt;/li&gt;&lt;/ul&gt;</htmlView>
+          <jsonProperties>{"textTextarea": "&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Bocadillo de calamares:&lt;/strong&gt; el clásico de la zona de la Plaza Mayor.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Cocido madrileño:&lt;/strong&gt; plato de cuchara en tres vuelcos: sopa, garbanzos y carnes.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tortilla de patatas y croquetas:&lt;/strong&gt; en cualquier bar de barrio.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Churros con chocolate:&lt;/strong&gt; para desayunar o tras una noche larga.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vermut:&lt;/strong&gt; el aperitivo de los domingos.&lt;/li&gt;&lt;/ul&gt;"}</jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>d529da3c-4db7-4155-9a90-2e187905c5d8</odePageId>
+      <odeBlockId>7ed0c717e06d4843a078</odeBlockId>
+      <blockName>Cuándo ir</blockName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>d529da3c-4db7-4155-9a90-2e187905c5d8</odePageId>
+          <odeBlockId>7ed0c717e06d4843a078</odeBlockId>
+          <odeIdeviceId>f7177d2d488646288322</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView>&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Primavera y otoño:&lt;/strong&gt; temperaturas suaves y terrazas llenas; la mejor época.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Verano:&lt;/strong&gt; calor seco, con máximas de unos 35 °C en julio.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Invierno:&lt;/strong&gt; frío seco y cielos claros; en Navidad las calles se llenan de luces.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fiestas:&lt;/strong&gt; San Isidro en mayo y el Orgullo a principios de julio.&lt;/li&gt;&lt;/ul&gt;</htmlView>
+          <jsonProperties>{"textTextarea": "&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Primavera y otoño:&lt;/strong&gt; temperaturas suaves y terrazas llenas; la mejor época.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Verano:&lt;/strong&gt; calor seco, con máximas de unos 35 °C en julio.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Invierno:&lt;/strong&gt; frío seco y cielos claros; en Navidad las calles se llenan de luces.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fiestas:&lt;/strong&gt; San Isidro en mayo y el Orgullo a principios de julio.&lt;/li&gt;&lt;/ul&gt;"}</jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>8fdd8cc2-8190-45da-b956-69032aab4ee6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Consejos prácticos</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Consejos prácticos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>8fdd8cc2-8190-45da-b956-69032aab4ee6</odePageId>
+      <odeBlockId>3720b765485f40908b8c</odeBlockId>
+      <blockName>Antes de ir</blockName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>8fdd8cc2-8190-45da-b956-69032aab4ee6</odePageId>
+          <odeBlockId>3720b765485f40908b8c</odeBlockId>
+          <odeIdeviceId>581798ab2b7f4b0b9fbd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView>&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Horarios:&lt;/strong&gt; se come hacia las 14:00–15:30 y se cena a partir de las 21:00.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Transporte:&lt;/strong&gt; el metro llega a casi todas partes y el aeropuerto de Barajas tiene conexión directa. El centro se recorre bien a pie.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Museos:&lt;/strong&gt; reserva entrada online y consulta las franjas gratuitas, que cambian según el museo.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Carteristas:&lt;/strong&gt; cuidado en el metro, la Puerta del Sol y el Rastro.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Calzado:&lt;/strong&gt; lleva zapatos cómodos; se anda mucho.&lt;/li&gt;&lt;li&gt;&lt;em&gt;Los datos son orientativos: confirma horarios y precios antes de viajar.&lt;/em&gt;&lt;/li&gt;&lt;/ul&gt;</htmlView>
+          <jsonProperties>{"textTextarea": "&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Horarios:&lt;/strong&gt; se come hacia las 14:00–15:30 y se cena a partir de las 21:00.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Transporte:&lt;/strong&gt; el metro llega a casi todas partes y el aeropuerto de Barajas tiene conexión directa. El centro se recorre bien a pie.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Museos:&lt;/strong&gt; reserva entrada online y consulta las franjas gratuitas, que cambian según el museo.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Carteristas:&lt;/strong&gt; cuidado en el metro, la Puerta del Sol y el Rastro.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Calzado:&lt;/strong&gt; lleva zapatos cómodos; se anda mucho.&lt;/li&gt;&lt;li&gt;&lt;em&gt;Los datos son orientativos: confirma horarios y precios antes de viajar.&lt;/em&gt;&lt;/li&gt;&lt;/ul&gt;"}</jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>d44880dc-c7a9-429d-8877-a4e676a0df36</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Vídeos y recursos</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Vídeos y recursos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>d44880dc-c7a9-429d-8877-a4e676a0df36</odePageId>
+      <odeBlockId>a83ae0184f334457a7a1</odeBlockId>
+      <blockName>Vídeos y recursos sobre Madrid</blockName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>d44880dc-c7a9-429d-8877-a4e676a0df36</odePageId>
+          <odeBlockId>a83ae0184f334457a7a1</odeBlockId>
+          <odeIdeviceId>2f94655d20804d48b405</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView>&lt;p&gt;Vídeos y reportajes relacionados con lo que has leído (se abren en una pestaña nueva):&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.museodelprado.es/en/whats-on/multimedia/welcome-museo-nacional-del-prado/f91326cc-7a18-4027-abda-c2868d91c6d1" target="_blank" rel="noopener"&gt;Bienvenidos al Museo del Prado&lt;/a&gt;: vídeo oficial del museo. Va con la sección «Arte e historia».&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.esmadrid.com/paisaje-de-la-luz-madrid-lista-patrimonio-humanidad-unesco" target="_blank" rel="noopener"&gt;Paisaje de la Luz: el Retiro y el Paseo del Prado&lt;/a&gt;: reportaje de esMADRID sobre el parque y el Paseo del Arte, Patrimonio Mundial de la UNESCO desde 2021.&lt;/li&gt;&lt;li&gt;&lt;a href="https://vimeo.com/553080811" target="_blank" rel="noopener"&gt;10 planes para vivir Madrid&lt;/a&gt;: vídeo del Ayuntamiento, premiado en 2022.&lt;/li&gt;&lt;li&gt;&lt;a href="https://w3.esmadrid.com/en/node/698" target="_blank" rel="noopener"&gt;10 ways to experience Madrid&lt;/a&gt;: pieza animada de esMADRID con propuestas turísticas y culturales.&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.esmadrid.com/recetas-madrid" target="_blank" rel="noopener"&gt;Recetas de Madrid&lt;/a&gt;: cocineros madrileños explican el cocido, los callos, la tortilla, las croquetas y el bocadillo de calamares.&lt;/li&gt;&lt;/ul&gt;</htmlView>
+          <jsonProperties>{"textTextarea": "&lt;p&gt;Vídeos y reportajes relacionados con lo que has leído (se abren en una pestaña nueva):&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=\"https://www.museodelprado.es/en/whats-on/multimedia/welcome-museo-nacional-del-prado/f91326cc-7a18-4027-abda-c2868d91c6d1\" target=\"_blank\" rel=\"noopener\"&gt;Bienvenidos al Museo del Prado&lt;/a&gt;: vídeo oficial del museo. Va con la sección «Arte e historia».&lt;/li&gt;&lt;li&gt;&lt;a href=\"https://www.esmadrid.com/paisaje-de-la-luz-madrid-lista-patrimonio-humanidad-unesco\" target=\"_blank\" rel=\"noopener\"&gt;Paisaje de la Luz: el Retiro y el Paseo del Prado&lt;/a&gt;: reportaje de esMADRID sobre el parque y el Paseo del Arte, Patrimonio Mundial de la UNESCO desde 2021.&lt;/li&gt;&lt;li&gt;&lt;a href=\"https://vimeo.com/553080811\" target=\"_blank\" rel=\"noopener\"&gt;10 planes para vivir Madrid&lt;/a&gt;: vídeo del Ayuntamiento, premiado en 2022.&lt;/li&gt;&lt;li&gt;&lt;a href=\"https://w3.esmadrid.com/en/node/698\" target=\"_blank\" rel=\"noopener\"&gt;10 ways to experience Madrid&lt;/a&gt;: pieza animada de esMADRID con propuestas turísticas y culturales.&lt;/li&gt;&lt;li&gt;&lt;a href=\"https://www.esmadrid.com/recetas-madrid\" target=\"_blank\" rel=\"noopener\"&gt;Recetas de Madrid&lt;/a&gt;: cocineros madrileños explican el cocido, los callos, la tortilla, las croquetas y el bocadillo de calamares.&lt;/li&gt;&lt;/ul&gt;"}</jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>e6b0705e-92e3-49fd-8097-d4330aa38dbb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Actividades</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>e6b0705e-92e3-49fd-8097-d4330aa38dbb</odePageId>
+      <odeBlockId>97f89e3b3d1a4e80af22</odeBlockId>
+      <blockName>Test de opción múltiple</blockName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>e6b0705e-92e3-49fd-8097-d4330aa38dbb</odePageId>
+          <odeBlockId>97f89e3b3d1a4e80af22</odeBlockId>
+          <odeIdeviceId>ded0a44bb45041d9bdfa</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView>&lt;p&gt;Elige una opción en cada pregunta y despliega «Ver respuesta» para comprobarla.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;¿En qué año se convirtió Madrid en capital de España?&lt;ul&gt;&lt;li&gt;a) 1492&lt;/li&gt;&lt;li&gt;b) 1561&lt;/li&gt;&lt;li&gt;c) 1812&lt;/li&gt;&lt;li&gt;d) 1936&lt;/li&gt;&lt;/ul&gt;&lt;details&gt;&lt;summary&gt;Ver respuesta&lt;/summary&gt;&lt;p&gt;&lt;strong&gt;b) 1561.&lt;/strong&gt; Felipe II instaló aquí la corte en 1561.&lt;/p&gt;&lt;/details&gt;&lt;/li&gt;&lt;li&gt;¿Qué famosa obra de Picasso se expone en el Museo Reina Sofía?&lt;ul&gt;&lt;li&gt;a) Las Meninas&lt;/li&gt;&lt;li&gt;b) El jardín de las delicias&lt;/li&gt;&lt;li&gt;c) Guernica&lt;/li&gt;&lt;li&gt;d) La maja desnuda&lt;/li&gt;&lt;/ul&gt;&lt;details&gt;&lt;summary&gt;Ver respuesta&lt;/summary&gt;&lt;p&gt;&lt;strong&gt;c) Guernica.&lt;/strong&gt; El Guernica.&lt;/p&gt;&lt;/details&gt;&lt;/li&gt;&lt;li&gt;¿Qué animal y qué árbol forman el símbolo de Madrid?&lt;ul&gt;&lt;li&gt;a) Toro y encina&lt;/li&gt;&lt;li&gt;b) Oso y madroño&lt;/li&gt;&lt;li&gt;c) León y olivo&lt;/li&gt;&lt;li&gt;d) Águila y pino&lt;/li&gt;&lt;/ul&gt;&lt;details&gt;&lt;summary&gt;Ver respuesta&lt;/summary&gt;&lt;p&gt;&lt;strong&gt;b) Oso y madroño.&lt;/strong&gt; El oso y el madroño.&lt;/p&gt;&lt;/details&gt;&lt;/li&gt;&lt;li&gt;¿Qué día se celebra San Isidro, patrón de Madrid?&lt;ul&gt;&lt;li&gt;a) 15 de mayo&lt;/li&gt;&lt;li&gt;b) 6 de enero&lt;/li&gt;&lt;li&gt;c) 24 de junio&lt;/li&gt;&lt;li&gt;d) 12 de octubre&lt;/li&gt;&lt;/ul&gt;&lt;details&gt;&lt;summary&gt;Ver respuesta&lt;/summary&gt;&lt;p&gt;&lt;strong&gt;a) 15 de mayo.&lt;/strong&gt; El 15 de mayo.&lt;/p&gt;&lt;/details&gt;&lt;/li&gt;&lt;li&gt;¿Dónde está el kilómetro cero de las carreteras españolas?&lt;ul&gt;&lt;li&gt;a) Plaza Mayor&lt;/li&gt;&lt;li&gt;b) Puerta de Alcalá&lt;/li&gt;&lt;li&gt;c) Puerta del Sol&lt;/li&gt;&lt;li&gt;d) Plaza de Cibeles&lt;/li&gt;&lt;/ul&gt;&lt;details&gt;&lt;summary&gt;Ver respuesta&lt;/summary&gt;&lt;p&gt;&lt;strong&gt;c) Puerta del Sol.&lt;/strong&gt; En la Puerta del Sol.&lt;/p&gt;&lt;/details&gt;&lt;/li&gt;&lt;li&gt;¿Qué lugar es un templo egipcio auténtico, regalo de Egipto a España?&lt;ul&gt;&lt;li&gt;a) Palacio Real&lt;/li&gt;&lt;li&gt;b) Plaza Mayor&lt;/li&gt;&lt;li&gt;c) Templo de Debod&lt;/li&gt;&lt;li&gt;d) Gran Vía&lt;/li&gt;&lt;/ul&gt;&lt;details&gt;&lt;summary&gt;Ver respuesta&lt;/summary&gt;&lt;p&gt;&lt;strong&gt;c) Templo de Debod.&lt;/strong&gt; El Templo de Debod.&lt;/p&gt;&lt;/details&gt;&lt;/li&gt;&lt;li&gt;¿Qué mercadillo se celebra los domingos y festivos en La Latina?&lt;ul&gt;&lt;li&gt;a) Mercado de San Miguel&lt;/li&gt;&lt;li&gt;b) El Rastro&lt;/li&gt;&lt;li&gt;c) Matadero Madrid&lt;/li&gt;&lt;li&gt;d) Mercado de la Paz&lt;/li&gt;&lt;/ul&gt;&lt;details&gt;&lt;summary&gt;Ver respuesta&lt;/summary&gt;&lt;p&gt;&lt;strong&gt;b) El Rastro.&lt;/strong&gt; El Rastro.&lt;/p&gt;&lt;/details&gt;&lt;/li&gt;&lt;li&gt;¿Qué parque, Patrimonio Mundial de la UNESCO desde 2021, tiene estanque y Palacio de Cristal?&lt;ul&gt;&lt;li&gt;a) Casa de Campo&lt;/li&gt;&lt;li&gt;b) Parque del Oeste&lt;/li&gt;&lt;li&gt;c) Madrid Río&lt;/li&gt;&lt;li&gt;d) El Retiro&lt;/li&gt;&lt;/ul&gt;&lt;details&gt;&lt;summary&gt;Ver respuesta&lt;/summary&gt;&lt;p&gt;&lt;strong&gt;d) El Retiro.&lt;/strong&gt; El Retiro.&lt;/p&gt;&lt;/details&gt;&lt;/li&gt;&lt;li&gt;¿Por qué se dice que el cocido madrileño es «de tres vuelcos»?&lt;ul&gt;&lt;li&gt;a) Se cocina durante tres horas&lt;/li&gt;&lt;li&gt;b) Se sirve en tres partes: caldo, garbanzos con verduras y carnes&lt;/li&gt;&lt;li&gt;c) Lleva tres tipos de legumbre&lt;/li&gt;&lt;li&gt;d) Se come tres veces por semana&lt;/li&gt;&lt;/ul&gt;&lt;details&gt;&lt;summary&gt;Ver respuesta&lt;/summary&gt;&lt;p&gt;&lt;strong&gt;b) Se sirve en tres partes: caldo, garbanzos con verduras y carnes.&lt;/strong&gt; Se sirve en tres partes: sopa, garbanzos con verduras y carnes.&lt;/p&gt;&lt;/details&gt;&lt;/li&gt;&lt;li&gt;¿Qué dos ciudades Patrimonio de la Humanidad están a unos 30 minutos en tren de alta velocidad?&lt;ul&gt;&lt;li&gt;a) Ávila y Salamanca&lt;/li&gt;&lt;li&gt;b) Valencia y Zaragoza&lt;/li&gt;&lt;li&gt;c) Córdoba y Sevilla&lt;/li&gt;&lt;li&gt;d) Toledo y Segovia&lt;/li&gt;&lt;/ul&gt;&lt;details&gt;&lt;summary&gt;Ver respuesta&lt;/summary&gt;&lt;p&gt;&lt;strong&gt;d) Toledo y Segovia.&lt;/strong&gt; Toledo y Segovia.&lt;/p&gt;&lt;/details&gt;&lt;/li&gt;&lt;/ol&gt;</htmlView>
+          <jsonProperties>{"textTextarea": "&lt;p&gt;Elige una opción en cada pregunta y despliega «Ver respuesta» para comprobarla.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;¿En qué año se convirtió Madrid en capital de España?&lt;ul&gt;&lt;li&gt;a) 1492&lt;/li&gt;&lt;li&gt;b) 1561&lt;/li&gt;&lt;li&gt;c) 1812&lt;/li&gt;&lt;li&gt;d) 1936&lt;/li&gt;&lt;/ul&gt;&lt;details&gt;&lt;summary&gt;Ver respuesta&lt;/summary&gt;&lt;p&gt;&lt;strong&gt;b) 1561.&lt;/strong&gt; Felipe II instaló aquí la corte en 1561.&lt;/p&gt;&lt;/details&gt;&lt;/li&gt;&lt;li&gt;¿Qué famosa obra de Picasso se expone en el Museo Reina Sofía?&lt;ul&gt;&lt;li&gt;a) Las Meninas&lt;/li&gt;&lt;li&gt;b) El jardín de las delicias&lt;/li&gt;&lt;li&gt;c) Guernica&lt;/li&gt;&lt;li&gt;d) La maja desnuda&lt;/li&gt;&lt;/ul&gt;&lt;details&gt;&lt;summary&gt;Ver respuesta&lt;/summary&gt;&lt;p&gt;&lt;strong&gt;c) Guernica.&lt;/strong&gt; El Guernica.&lt;/p&gt;&lt;/details&gt;&lt;/li&gt;&lt;li&gt;¿Qué animal y qué árbol forman el símbolo de Madrid?&lt;ul&gt;&lt;li&gt;a) Toro y encina&lt;/li&gt;&lt;li&gt;b) Oso y madroño&lt;/li&gt;&lt;li&gt;c) León y olivo&lt;/li&gt;&lt;li&gt;d) Águila y pino&lt;/li&gt;&lt;/ul&gt;&lt;details&gt;&lt;summary&gt;Ver respuesta&lt;/summary&gt;&lt;p&gt;&lt;strong&gt;b) Oso y madroño.&lt;/strong&gt; El oso y el madroño.&lt;/p&gt;&lt;/details&gt;&lt;/li&gt;&lt;li&gt;¿Qué día se celebra San Isidro, patrón de Madrid?&lt;ul&gt;&lt;li&gt;a) 15 de mayo&lt;/li&gt;&lt;li&gt;b) 6 de enero&lt;/li&gt;&lt;li&gt;c) 24 de junio&lt;/li&gt;&lt;li&gt;d) 12 de octubre&lt;/li&gt;&lt;/ul&gt;&lt;details&gt;&lt;summary&gt;Ver respuesta&lt;/summary&gt;&lt;p&gt;&lt;strong&gt;a) 15 de mayo.&lt;/strong&gt; El 15 de mayo.&lt;/p&gt;&lt;/details&gt;&lt;/li&gt;&lt;li&gt;¿Dónde está el kilómetro cero de las carreteras españolas?&lt;ul&gt;&lt;li&gt;a) Plaza Mayor&lt;/li&gt;&lt;li&gt;b) Puerta de Alcalá&lt;/li&gt;&lt;li&gt;c) Puerta del Sol&lt;/li&gt;&lt;li&gt;d) Plaza de Cibeles&lt;/li&gt;&lt;/ul&gt;&lt;details&gt;&lt;summary&gt;Ver respuesta&lt;/summary&gt;&lt;p&gt;&lt;strong&gt;c) Puerta del Sol.&lt;/strong&gt; En la Puerta del Sol.&lt;/p&gt;&lt;/details&gt;&lt;/li&gt;&lt;li&gt;¿Qué lugar es un templo egipcio auténtico, regalo de Egipto a España?&lt;ul&gt;&lt;li&gt;a) Palacio Real&lt;/li&gt;&lt;li&gt;b) Plaza Mayor&lt;/li&gt;&lt;li&gt;c) Templo de Debod&lt;/li&gt;&lt;li&gt;d) Gran Vía&lt;/li&gt;&lt;/ul&gt;&lt;details&gt;&lt;summary&gt;Ver respuesta&lt;/summary&gt;&lt;p&gt;&lt;strong&gt;c) Templo de Debod.&lt;/strong&gt; El Templo de Debod.&lt;/p&gt;&lt;/details&gt;&lt;/li&gt;&lt;li&gt;¿Qué mercadillo se celebra los domingos y festivos en La Latina?&lt;ul&gt;&lt;li&gt;a) Mercado de San Miguel&lt;/li&gt;&lt;li&gt;b) El Rastro&lt;/li&gt;&lt;li&gt;c) Matadero Madrid&lt;/li&gt;&lt;li&gt;d) Mercado de la Paz&lt;/li&gt;&lt;/ul&gt;&lt;details&gt;&lt;summary&gt;Ver respuesta&lt;/summary&gt;&lt;p&gt;&lt;strong&gt;b) El Rastro.&lt;/strong&gt; El Rastro.&lt;/p&gt;&lt;/details&gt;&lt;/li&gt;&lt;li&gt;¿Qué parque, Patrimonio Mundial de la UNESCO desde 2021, tiene estanque y Palacio de Cristal?&lt;ul&gt;&lt;li&gt;a) Casa de Campo&lt;/li&gt;&lt;li&gt;b) Parque del Oeste&lt;/li&gt;&lt;li&gt;c) Madrid Río&lt;/li&gt;&lt;li&gt;d) El Retiro&lt;/li&gt;&lt;/ul&gt;&lt;details&gt;&lt;summary&gt;Ver respuesta&lt;/summary&gt;&lt;p&gt;&lt;strong&gt;d) El Retiro.&lt;/strong&gt; El Retiro.&lt;/p&gt;&lt;/details&gt;&lt;/li&gt;&lt;li&gt;¿Por qué se dice que el cocido madrileño es «de tres vuelcos»?&lt;ul&gt;&lt;li&gt;a) Se cocina durante tres horas&lt;/li&gt;&lt;li&gt;b) Se sirve en tres partes: caldo, garbanzos con verduras y carnes&lt;/li&gt;&lt;li&gt;c) Lleva tres tipos de legumbre&lt;/li&gt;&lt;li&gt;d) Se come tres veces por semana&lt;/li&gt;&lt;/ul&gt;&lt;details&gt;&lt;summary&gt;Ver respuesta&lt;/summary&gt;&lt;p&gt;&lt;strong&gt;b) Se sirve en tres partes: caldo, garbanzos con verduras y carnes.&lt;/strong&gt; Se sirve en tres partes: sopa, garbanzos con verduras y carnes.&lt;/p&gt;&lt;/details&gt;&lt;/li&gt;&lt;li&gt;¿Qué dos ciudades Patrimonio de la Humanidad están a unos 30 minutos en tren de alta velocidad?&lt;ul&gt;&lt;li&gt;a) Ávila y Salamanca&lt;/li&gt;&lt;li&gt;b) Valencia y Zaragoza&lt;/li&gt;&lt;li&gt;c) Córdoba y Sevilla&lt;/li&gt;&lt;li&gt;d) Toledo y Segovia&lt;/li&gt;&lt;/ul&gt;&lt;details&gt;&lt;summary&gt;Ver respuesta&lt;/summary&gt;&lt;p&gt;&lt;strong&gt;d) Toledo y Segovia.&lt;/strong&gt; Toledo y Segovia.&lt;/p&gt;&lt;/details&gt;&lt;/li&gt;&lt;/ol&gt;"}</jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
